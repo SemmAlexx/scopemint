@@ -1,0 +1,16 @@
+{
+  "documents": [
+    {
+      "file": "sample-estimate.pdf",
+      "pages": 1,
+      "textExtractable": true
+    },
+    {
+      "file": "multipage-estimate.pdf",
+      "pages": 4,
+      "textExtractable": true
+    }
+  ],
+  "sampleTotalVerified": 99360,
+  "cyrillicTextVerified": true
+}

@@ -1,0 +1,6 @@
+{
+  "serviceWorkerControlled": true,
+  "networkOfflineDuringReloadAndPdf": true,
+  "persistedEstimateRecovered": true,
+  "pdfDownloaded": true
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Actual Chromium with IndexedDB and downloaded PDF documents; synthetic business and client",
+  "firstFinalMinorUnits": 99360,
+  "secondFinalMinorUnits": 105840,
+  "previousPdfRetainedOriginalBusiness": true,
+  "readOnlyFinals": true,
+  "finalVersionCount": 2,
+  "pageAndConsoleErrors": []
+}
